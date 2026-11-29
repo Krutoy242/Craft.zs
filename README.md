@@ -25,8 +25,8 @@ A [ZenScript](https://docs.blamejared.com/) auxiliary scripts for quick recipe m
 
 Drop content of this repo into your Minecraft 1.12 `scripts/craft/` folder.
 
-**Extended Crafting** mod optional.
-
+- **ZenUtils** mod required.  
+- **Extended Crafting** mod optional.
 
 ## Usage
 
